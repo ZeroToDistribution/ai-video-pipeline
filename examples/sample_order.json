@@ -1,0 +1,13 @@
+{
+  "order_id": "ORDER-0001",
+  "film_id": "sample_holiday_short",
+  "child_name": "Alex",
+  "pronunciation": "AL-eks",
+  "gender": "boy",
+  "photo_path": "./data/example_subject_photo.png",
+  "dedication_body": "For Alex, may every winter night feel bright and full of wonder.",
+  "dedication_signature": "With love, Sam",
+  "tts_replacements": {},
+  "retention_hours": 24.0,
+  "delete_source_after_crop": false
+}

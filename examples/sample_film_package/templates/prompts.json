@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "notes": "Each personalized slot pairs @Image1 (EXIF-stripped 600x600 subject bust) with @Image2 (locked 16:9 gray-mannequin template frame) so camera angle, lighting, wardrobe, and background remain identical across orders.",
+  "slots": [
+    {
+      "clip_id": "S02",
+      "template_file": "templates/tpl_S02_mannequin.png",
+      "model": "seedance-2.5-flash",
+      "duration_sec": 4,
+      "resolution": "720p",
+      "aspect_ratio": "16:9",
+      "generate_audio": false,
+      "prompt_template": "Replace only the gray clay mannequin head inside the winter hood of @Image2 with the exact photorealistic face and hair of the young {boy_girl} from @Image1 (zero 3d or cartoon stylization). Keep the exact wardrobe, warm lantern lighting, snowy pine background, and locked medium close-up camera framing from @Image2. The {boy_girl} looks upward with gentle wonder and a soft natural smile as snowflakes drift past."
+    }
+  ]
+}

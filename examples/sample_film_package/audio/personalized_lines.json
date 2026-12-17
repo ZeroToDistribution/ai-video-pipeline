@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "model_id": "eleven_v4",
+  "voice_id": "YOUR_ELEVENLABS_VOICE_ID",
+  "voice_name": "Storybook Narrator",
+  "lines": [
+    {
+      "clip_id": "S00",
+      "text_template": "A winter tale, starring {name}.",
+      "audio_offset_sec": 0.80,
+      "tempo": 1.0,
+      "max_silence_sec": 0.45,
+      "max_budget_sec": 3.5
+    },
+    {
+      "clip_id": "S02",
+      "text_template": "Outside the window, {name} spotted a tiny golden glow dancing in the snow, and {he/she} pulled on {his/her} coat.",
+      "audio_offset_sec": 0.30,
+      "tempo": 1.0,
+      "max_silence_sec": 0.45,
+      "max_budget_sec": 3.5
+    },
+    {
+      "clip_id": "S99",
+      "text_template": "For {name}, {dedication}",
+      "audio_offset_sec": 0.40,
+      "tempo": 1.0,
+      "max_silence_sec": 0.45,
+      "max_budget_sec": null
+    }
+  ]
+}

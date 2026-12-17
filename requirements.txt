@@ -1,0 +1,10 @@
+# Core runtime dependencies (lightweight, pure Python + Pillow + NumPy)
+# System requirement: FFmpeg + FFprobe (brew install ffmpeg / apt install ffmpeg)
+Pillow>=10.0.0
+numpy>=1.26.0
+
+# Optional enhanced face-detection / likeness QA backends (uncomment if needed):
+# mediapipe>=0.10.14
+# opencv-python-headless>=4.10.0
+# insightface>=0.7.3
+# onnxruntime>=1.19.0

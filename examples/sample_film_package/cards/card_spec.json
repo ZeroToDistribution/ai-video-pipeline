@@ -1,0 +1,17 @@
+{
+  "style": "winter_star",
+  "width": 1280,
+  "height": 720,
+  "title": {
+    "bg_file": "cards/title_bg.png",
+    "line1": "A PERSONALIZED SHORT FILM",
+    "line2": "The Lantern in the Snow",
+    "line3": "Starring {name}"
+  },
+  "dedication": {
+    "bg_file": "cards/dedication_bg.png",
+    "line1": "For {name},",
+    "line2": "{dedication_body}",
+    "line3": "{dedication_signature}"
+  }
+}

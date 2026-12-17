@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "film_id": "sample_holiday_short",
+  "title": "The Lantern in the Snow",
+  "description": "Generic reference manifest showing Shot/Reverse-Shot separation: 22 evergreen shots ($0 variable COGS) + 6 personalized 4s face close-ups (~$3.86 on Seedance 2.5 Flash) + 2 programmatic Rec.709 cards.",
+  "fps": 24,
+  "resolution": {
+    "width": 1280,
+    "height": 720
+  },
+  "color_spec": {
+    "colorspace": "bt709",
+    "color_primaries": "bt709",
+    "color_trc": "bt709",
+    "color_range": "tv",
+    "luma_bounds": [16, 235]
+  },
+  "audio_spec": {
+    "sample_rate": 48000,
+    "channels": 2,
+    "target_lufs": -14.0,
+    "post_aac_max_dbtp": -1.5
+  },
+  "expected_runtime_sec": 180.0,
+  "expected_total_frames": 4320,
+  "counts": {
+    "total_clips": 30,
+    "evergreen_pregraded": 22,
+    "personalized_video": 6,
+    "programmatic_cards": 2,
+    "audio_neutral": 18,
+    "audio_pronoun_he": 4,
+    "audio_pronoun_she": 4,
+    "audio_personalized": 6
+  },
+  "slot_architecture_summary": {
+    "evergreen_runtime_share_pct": 78,
+    "personalized_slots": ["S02", "S06", "S11", "S16", "S22", "S27"],
+    "personalized_clip_duration_sec": 4,
+    "video_model_default": "seedance-2.5-flash",
+    "estimated_variable_cogs_usd": {
+      "personalized_video_6x4s": 3.86,
+      "personalized_narration_tts": 0.22,
+      "evergreen_and_cards": 0.00,
+      "compute_and_reroll_buffer": 0.25,
+      "blended_total_range": "4.00-4.55"
+    }
+  }
+}
