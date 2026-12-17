@@ -1,4 +1,4 @@
-# Shot/Reverse-Shot AI Video Pipeline
+# AI Video Pipeline
 
 We personalized a three-minute animated film for **about $4 per order**. The trick was to generate just 24 seconds of new video each time.
 
@@ -12,7 +12,7 @@ Picture a child spotting a lantern in the snow.
 2. **Cut to the child's reaction.** This is the shot we generate for each order. We use a portrait for the face and a template for the clothes, lighting and camera angle.
 3. **Cut back to the lantern.** We're back to footage we can reuse.
 
-That's the idea behind shot/reverse-shot. We also personalize the narration, title and dedication. Python handles each order and FFmpeg puts the film together.
+We also personalize the narration, title and dedication. Python handles each order and FFmpeg puts the film together.
 
 ## Where the $4 goes
 
